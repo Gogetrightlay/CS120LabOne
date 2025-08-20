@@ -9,4 +9,6 @@ practicing git and codespaces
   *italic*
   **bold**
 
+Here is some C code
+I made these changes 
   
